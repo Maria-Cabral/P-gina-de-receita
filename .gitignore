@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Receita</title>
+</head>
+
+<body>
+
+    <main>
+
+        <section id="about">
+            <h1>Cupcake de café com chantilly</h1>
+
+            <p>
+                O bolinho perfeito para acompanhar o café de todos os dias.
+                É muito fácil de fazer e ainda por cima fica maravilhoso.
+                Com certeza vai impressionar!
+            </p>
+
+            <p>
+                <strong>Tempo:</strong> 1h10 <br>
+                <strong>Rendimento:</strong> 12 porções <br>
+                <strong>Dificuldade:</strong> Fácil
+            </p>
+        </section>
+
+        <section id="ingredients">
+            <h2>Ingredientes</h2>
+
+            <ul>
+                <li>2 ovos</li>
+                <li>1 xícara de açúcar</li>
+                <li>1/2 xícara de óleo</li>
+                <li>1 xícara de café forte</li>
+                <li>2 xícaras de farinha de trigo</li>
+                <li>1 colher de sopa de fermento</li>
+                <li>Chantilly para decorar</li>
+            </ul>
+        </section>
+
+        <section id="preparation">
+            <h2>Modo de preparo</h2>
+
+            <ol>
+                <li>Preaqueça o forno a 180°C.</li>
+                <li>Misture os ovos, o açúcar e o óleo.</li>
+                <li>Adicione o café e misture bem.</li>
+                <li>Acrescente a farinha aos poucos.</li>
+                <li>Adicione o fermento por último.</li>
+                <li>Coloque a massa nas forminhas.</li>
+                <li>Asse por aproximadamente 35 minutos.</li>
+                <li>Depois de frio, decore com chantilly.</li>
+            </ol>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
+
